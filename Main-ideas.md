@@ -1,5 +1,17 @@
 # Building a website using Flask.
 
-## Website title: Girls' Code Pal
+1. Website title: Girls' Code Pal
+
+Front page
+Sign-up page: student or mentor/ a typeform (www.typeform.com)
+Databse - MySQL
+Mentor's profile page
+Mailgun to respond (using an API)
+
+
+
+
+
+
 
 
