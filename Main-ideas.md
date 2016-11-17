@@ -2,12 +2,14 @@
 
 1. Website title: Girls' Code Pal
 
-* Front page
-* Sign-up page: student or mentor/ a typeform (www.typeform.com)
-* Databse - MySQL
-* Mentor's profile page
+* Front page and HTML (Tatiana)
+* Sign-up page: student or mentor/ a typeform (www.typeform.com) (Ghadeer)
+* Databse - MySQL (Deborah)
+* Mentor's profile page 
 * Testimonial page (user feedback)
-* Mailgun to respond (using an API)
+* Mailgun to respond (using an API) (Deborah)
+* Chat functionality (Daisy)
+
 
 
 
